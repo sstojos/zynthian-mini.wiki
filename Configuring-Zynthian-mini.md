@@ -1,6 +1,6 @@
 Connect zynthian mini to power by connecting USB-C power adapter to Raspberry Pi bord. Use correct power adapter.
 
-Connect zynthian mini to network usign network cable attached to Raspberry Pi.
+Connect zynthian mini to network using network cable attached to Raspberry Pi.
 
 Wait for zynthian to start. Zynthian screen will be wrongly oriented, and encoders and push button will not work and push switches will not work. All this will need to be configured inside zynthian web UI.
 
@@ -10,7 +10,7 @@ On another device on the same network open browser and type zynthian IP address 
 
 You will need to find out zynthian IP address by going to your internet hub admin UI and go to screen where it shows connected devices.
 
-You will be prompted to login. Depending on the zytnhian image that you flashed to SD card you will have different default passswords. Go to official zynthian wiki page to find this out.
+You will be prompted to login. Depending on the zytnhian image that you flashed to SD card you will have different default passwords. Go to official zynthian wiki page to find this out.
 
 This is the screen shot of the zynthian web admin UI:
 
