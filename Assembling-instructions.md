@@ -1,1 +1,1 @@
-[[Component required|Components required]] 
+[[Components required|Components required]] 
