@@ -12,10 +12,10 @@ Main features of this build are:
 
 Here are some photos of assembled synth. Ignore some of the soldered yellow wires - they are there due to PCB design errors in regards of 4 bottom switches. These design errors are fixed.
 
-![Front Controller](resources/beta-photos/front-control.JPG)
-![Front Mixer](resources/beta-photos/front-mixer.JPG)
-![Front Sequencer](resources/beta-photos/front-sequencer.JPG)
-![Back](resources/beta-photos/back-on-white.JPG)
+![Front Controller](https://github.com/sstojos/zynthian-mini/resources/beta-photos/front-control.JPG)
+![Front Mixer](https://github.com/sstojos/zynthian-mini/resources/beta-photos/front-mixer.JPG)
+![Front Sequencer](https://github.com/sstojos/zynthian-mini/resources/beta-photos/front-sequencer.JPG)
+![Back](https://github.com/sstojos/zynthian-mini/resources/beta-photos/back-on-white.JPG)
 
 Click on the links bellow for more information.
 
