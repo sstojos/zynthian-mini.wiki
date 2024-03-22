@@ -1,0 +1,73 @@
+Connect zynthian mini to power by connecting USB-C power adapter to Raspberry Pi bord. Use correct power adapter.
+
+Connect zynthian mini to network usign network cable attached to Raspberry Pi.
+
+Wait for zynthian to start. Zynthian screen will be wrongly oriented, and encoders and push button will not work and push switches will not work. All this will need to be configured inside zynthian web UI.
+
+## Connect to zynthian web UI
+
+On another device on the same network open browser and type zynthian IP address in the address bar.
+
+You will need to find out zynthian IP address by going to your internet hub admin UI and go to screen where it shows connected devices.
+
+You will be prompted to login. Depending on the zytnhian image that you flashed to SD card you will have different default passswords. Go to official zynthian wiki page to find this out.
+
+This is the screen shot of the zynthian web admin UI:
+
+![zynthian web admin UI](https://github.com/sstojos/zynthian-mini/raw/main/resources/beta-photos/config-1.png)
+
+The main hardware configuration sections that need to be configured for Zynthian mini are inside the red boxes.
+
+## Configure screen orientation
+
+* On Zynthian web admin UI home screen click on Display inside Hardware section to go to display admin page. 
+
+* Select "MIPI DSI 800x480 (inverted)" inside the drop down options.
+
+* Click on Save and wait for save to finish.
+
+* Go back to home screen by clicking Zynthian logo on the top right corner.
+
+## Configure sound card
+
+* On Zynthian web admin UI home screen click on Audio inside Hardware section to go to audio admin page. 
+
+* Select "Hifiberry Dac+ Light" inside the drop down options.
+
+* Click on Save and wait for save to finish.
+
+* Go back to home screen by clicking Zynthian logo on the top right corner.
+
+## Configure encoder and push button wiring 
+
+* On Zynthian web admin UI home screen click on Wiring inside Hardware section to go to wiring admin page. 
+
+* Select "Mcp23017 Zynaptik-3 Zynface" inside the "Wiring Layout" drop down options.
+
+* Click on Advance view on top right corner
+
+* Select 0x20 inside "MCP23017 I2C Address" drop down.
+
+* Select what actions you would like to be associated to bottom push switches by selecting one of the option inside "Customization Profile".  I use V4 Arrows which is the same as V5.
+
+* Click on Save and wait for save to finish.
+
+* Go back to home screen by clicking Zynthian logo on the top right corner.
+
+## Configure UI graphics for right encoders layout
+
+* Select "UI Options" from Interface drop down on the top of Zynthian web admin home page.
+
+* Find a field called "Graphic layout" inside "Graphic and Usability" section.
+
+* Select "Knobs at right (Z2 & V5)"
+
+* Click on Save and wait for save to finish.
+
+* Go back to home screen by clicking Zynthian logo on the top right corner.
+
+## Restart
+
+Restart the Zynthian mini after the all configuration is done.
+
+
