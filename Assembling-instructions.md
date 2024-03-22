@@ -38,4 +38,26 @@ Then solder three MIDI connectors.
 
  ![Components](https://github.com/sstojos/zynthian-mini/blob/main/resources/beta-photos/assembly-step-6.png)
 
+You have now finished soldering components that are placed on the bottom part of PCB. Now it is the time to solder encoders and push buttons on the top side of the PCB.
+
+ ![Components](https://github.com/sstojos/zynthian-mini/blob/main/resources/beta-photos/assembly-step-7.png)
+
+You have finished the hard part - soldering. Now you just need to assemble everything together.
+
+First connect short cable that comes with a screen to the screen. Then screw small hex mounts for Raspberry Pi. Do not connect Raspberry Pi yet. Finally connect PCB to the screen using 4 long 25mm hex screens. Make sure that screen cable went through the PCB opening as on the photo bellow. Do not be confused that screen top is on the bottom. We will fix this wrong orientation in Zynthian config. It has to be like that so that Raspberry Pi USB and network  connections are easy to reach screen cable is easy to connect. The same orientation of the screen is on the original Zynthian V5.
+
+ ![Components](https://github.com/sstojos/zynthian-mini/blob/main/resources/beta-photos/assembly-step-8.png)
+
+Now attach Raspberry Pi to the screen with small M2.5 screws that came with the screen. Make sure that you have flashed latest stable Zynthian image to micro SD card and you have inserted micro SD card into Raspberry Pi before assembling. You can read more about flashing synthon image on Zynthian wiki.
+
+ ![Components](https://github.com/sstojos/zynthian-mini/blob/main/resources/beta-photos/assembly-step-9.png)
+
+Finally connect screen cable to PCB and PCB and Raspberry Pi with short ribbon cable.
+
+ ![Components](https://github.com/sstojos/zynthian-mini/blob/main/resources/beta-photos/assembly-step-10.png)
+
+Now go to [[configuring zynthian|configuring zynthian]] page to configure Zynthian mini hardware.
+
+
+
 
