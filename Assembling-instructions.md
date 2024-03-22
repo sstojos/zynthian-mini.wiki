@@ -48,7 +48,7 @@ First connect short cable that comes with a screen to the screen. Then screw sma
 
  ![Components](https://github.com/sstojos/zynthian-mini/blob/main/resources/beta-photos/assembly-step-8.png)
 
-Now attach Raspberry Pi to the screen with small M2.5 screws that came with the screen. Make sure that you have flashed latest stable Zynthian image to micro SD card and you have inserted micro SD card into Raspberry Pi before assembling. You can read more about flashing synthon image on Zynthian wiki. Finally connect screen cable to PCB and PCB and Raspberry Pi with short ribbon cable.
+Now attach Raspberry Pi to the screen with small M2.5 screws that came with the screen. Make sure that you have flashed latest stable Zynthian image to micro SD card and you have inserted micro SD card into Raspberry Pi before assembling. You can read more about flashing Zynthian image on Zynthian wiki. Finally connect screen cable to PCB and PCB and Raspberry Pi with short ribbon cable.
 
  ![Components](https://github.com/sstojos/zynthian-mini/blob/main/resources/beta-photos/assembly-step-9.png)
 
