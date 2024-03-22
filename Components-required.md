@@ -122,3 +122,8 @@
     Package: 40 pin cable short  
     Quantity: 1  
     Where to buy: https://www.aliexpress.com/item/1005003408895036.html
+
+* Hex brass standoff spacers male  
+    Value: M2.5x25mmx5mm  
+    Quantity: 4  
+    Where to buy: https://www.aliexpress.com/item/32843178070.html
