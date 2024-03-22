@@ -1,5 +1,7 @@
 Welcome to the zynthian-mini wiki!
 
+
+
 Here you can find how to assemble and configure zynthian mini.
 
 Click on the link bellow for more information.
