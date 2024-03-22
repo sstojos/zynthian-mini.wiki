@@ -4,7 +4,7 @@ To assemble zynthian mini you will require:
 * All components that need to be soldered to PCB, screen and cable. For detail list of all components check [[components required|Components required]] page.
 * Raspberry Pi 4
 
-Note: If you have PCB v1.0 you will need to fix PCB error for push switches. PCB version is printed together with Zynthian Mini logo. Read how to do this here [[here|PCB version 1 fix]].
+Note: If you have PCB v1.0 you will need to fix PCB error for push switches. PCB version is printed together with Zynthian Mini logo. Read how to do this [[here|PCB version 1 fix]].
 
 First get PCB and all components sorted  by their type. Check their values using digital multimeter to make sure that you properly sorted.
 
@@ -52,7 +52,7 @@ Now attach Raspberry Pi to the screen with small M2.5 screws that came with the 
 
  ![Components](https://github.com/sstojos/zynthian-mini/blob/main/resources/beta-photos/assembly-step-9.png)
 
-Now go to [[configuring zynthian|configuring zynthian]] page to configure Zynthian mini hardware.
+Now go to [[configuring zynthian mini|configuring zynthian mini]] page to configure Zynthian mini hardware.
 
 
 
