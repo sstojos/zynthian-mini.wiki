@@ -10,7 +10,7 @@ First get PCB and all components sorted  by their type. Check their values using
 
  ![Components](https://github.com/sstojos/zynthian-mini/blob/main/resources/beta-photos/components.jpg)
 
-Heat up the solder iron and make sure that its tip is clean. If not put some solder on it and clean it with wet sponge. It has to be shine silver tip.
+Heat up the solder iron and make sure that its tip is clean. If not put some solder on it and clean it with wet sponge. It has to be shiny silver tip.
 
 Start by soldering back side of the PCB. Order of soldering is always from smallest to tallest components. 
 
