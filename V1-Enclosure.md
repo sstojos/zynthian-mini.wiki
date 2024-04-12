@@ -1,0 +1,3 @@
+V1 Zynthian MINI can be enclosed into a simple case that consists of the additional top and botttom PCBs that are  simple created as PCBs without any etching but with a proper silkscreen that represent the functions of encoders and additional functional buttons in the same way as zynthian v4.
+
+V1 Zynthian MINI can also be enclosed inside the case that can is 3d printed. Design of the 3d printed case can be found inside the github CAD folder. At the time of writing there is no yet published design for V1 enclosures because the focus is on finishing v2 enclosures. Once V2 encolsures are finished and tested the similar design will be created for V1.
