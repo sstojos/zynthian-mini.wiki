@@ -28,8 +28,6 @@ There are several version of zynthian MINI.
 
 Each version has its own github branch. Each version has also its own wiki page for assembling instructions.
 
-Click on the links bellow for more information.
+Github main branch hosts that latest recommended version.
 
-* [V1 - Assembling instructions](https://github.com/sstojos/zynthian-mini/wiki/V1---Assembling-instructions)
-  * [V1 - Components required](https://github.com/sstojos/zynthian-mini/wiki/V1---Components-required)
-  * [V1 - Configuring Zynthian mini](https://github.com/sstojos/zynthian-mini/wiki/V1---Configuring-Zynthian-mini)
+Follow navigation section on the on right for more information of each version.
