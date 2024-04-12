@@ -52,6 +52,8 @@ Now attach Raspberry Pi to the screen with small M2.5 screws that came with the 
 
 Now go to [[V1 Configuring zynthian mini|V1 configuring zynthian mini]] page to configure Zynthian mini hardware.
 
+Once everything is configured and working it is a time to put zynthian into the enclosure. Instructions how to create one and how to assembly zynthian mini into it can be found inside [[V1 Enclosure|V1 Enclosure]] page.
+
 
 
 
