@@ -30,8 +30,6 @@ Each version has its own github branch. Each version has also its own wiki page 
 
 Click on the links bellow for more information.
 
-V1 assembling instructions:
-* [Assembling instructions](https://github.com/sstojos/zynthian-mini/wiki/Assembling-instructions)
-* [Components required](https://github.com/sstojos/zynthian-mini/wiki/Components-required)
-* [Configuring Zynthian mini](https://github.com/sstojos/zynthian-mini/wiki/Configuring-Zynthian-mini)
-* [PCB version 1 fix](https://github.com/sstojos/zynthian-mini/wiki/PCB-version-1-fix)
+* [Assembling instructions](https://github.com/sstojos/zynthian-mini/wiki/V1-Assembling-instructions)
+  * [Components required](https://github.com/sstojos/zynthian-mini/wiki/V1-Components-required)
+  * [Configuring Zynthian mini](https://github.com/sstojos/zynthian-mini/wiki/V1-Configuring-Zynthian-mini)
