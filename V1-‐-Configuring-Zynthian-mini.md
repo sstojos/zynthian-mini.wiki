@@ -46,7 +46,7 @@ The main hardware configuration sections that need to be configured for Zynthian
 
 * Click on Advance view on top right corner
 
-* Select 0x20 inside "MCP23017 I2C Address" drop down.
+* Make sure that 0x21 is inside "MCP23017 I2C Address".
 
 * Select what actions you would like to be associated to bottom push switches by selecting one of the option inside "Customization Profile".  I use V4 Arrows which is the same as V5.
 
