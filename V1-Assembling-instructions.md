@@ -1,6 +1,6 @@
 To assemble zynthian mini V1 version you will require:
 
-* PCB that need to be produced based on KiCad design in this repository. You can find it inside repository branch called v1-
+* PCB that need to be produced based on KiCad design in this repository. You can find it inside repository branch called [v1-4-buttons-no-audio-in](https://github.com/sstojos/zynthian-mini/tree/v1-4-buttons-no-audio-in)
 * All components that need to be soldered to PCB, screen and cable. For detail list of all components check [[V1 Components required|V1 Components required]] page.
 * Raspberry Pi 4
 
