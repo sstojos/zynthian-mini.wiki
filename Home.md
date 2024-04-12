@@ -6,15 +6,13 @@ The main features of zynthian MINI are:
 - include encoders and there swicthes controlled in the same way as zynthian v4 and v5 using the MCP23017 i/o extender
 - include MIDI IN, OUT and THRU
 - include AUDIO OUT (PMC5102 DAC) using very affordable i2S card
-- does not have cables apart form very short 40 ribbon cable for v2 version that is used to connect to raspberry pi. 
-- does not need the case to start but it include design of two type of enclosure
-  -- simple enclosure that only cover the top and bottom part of the device that can be also produced in the same wasy as PCBs
+- does not need any cabling inside (V1 require a short 40 pin ribbon cable). 
+- does not need the case to test it but it include design of two type of enclosure
+  -- simple enclosure that only cover the top and bottom part of the device that can be also produced in the same way as PCBs
   -- full enclosure that can be 3d printed
-- most of connectors are easy to reach
+- all connectors are easy to reach (V1  does not have RPI connectors aligned to the edge of the PCB)
 
 There are several version of zynthian MINI.
-
-- First beta version should not be used because it has the same features as v1 version and requrie additional button switch fix to get it fully working.
 
 - V1 version has 4 additional push buttons (similar to version 4). It also has raspberry pi fixed to screen screws and therefore rpi connectors are harder to reach because they are not aligned to the edge of the PCB.
 
@@ -31,5 +29,7 @@ There are several version of zynthian MINI.
 Each version has its own github branch. Each version has also its own wiki page for assembling instructions.
 
 Github main branch hosts that latest recommended version.
+
+This repo also include first "V1 beta" version that should not be used because it has the same features as V1 version and require additional buttons fix to get it fully working. It is hosted in this repository simple for historical reasons
 
 Follow navigation section on the on right for more information of each version.
