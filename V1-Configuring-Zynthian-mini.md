@@ -2,7 +2,7 @@ Connect zynthian mini to power by connecting USB-C power adapter to Raspberry Pi
 
 Connect zynthian mini to network using network cable attached to Raspberry Pi.
 
-Wait for zynthian to start. Zynthian screen will be wrongly oriented, and encoders and push button will not work and push switches will not work. All this will need to be configured inside zynthian web UI.
+Wait for zynthian to start. Zynthian screen will be wrongly oriented, encoders and their push button will not work. Also 4 additional push buttons will not work. All this will need to be configured inside zynthian web UI.
 
 ## Connect to zynthian web UI
 
