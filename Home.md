@@ -7,7 +7,9 @@ The main features of zynthian MINI are:
 - include MIDI IN, OUT and THRU
 - include AUDIO OUT (PMC5102 DAC) using very affordable i2S card
 - does not have cables apart form very short 40 ribbon cable for v2 version that is used to connect to raspberry pi. 
-- does not need the case to start with
+- does not need the case to start but it include design of two type of enclosure
+  -- simple enclosure that only cover the top and bottom part of the device that can be also produced in the same wasy as PCBs
+  -- full enclosure that can be 3d printed
 - most of connectors are easy to reach
 
 There are several version of zynthian MINI.
