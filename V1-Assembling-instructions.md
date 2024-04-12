@@ -4,6 +4,8 @@ To assemble zynthian mini V1 version you will require:
 * All components that need to be soldered to PCB, screen and cable. For detail list of all components check [[V1 Components required|V1 Components required]] page.
 * Raspberry Pi 4
 
+Do not be confused that some of the  instruction images shown here do not fully align to V1 PCB version. This is because they are taken when V1 beta PCB was assembled and therefore has slightly different position of few components. Always read the label of the component on the PCB if confused.
+
 First get PCB and all components sorted  by their type. Check their values using digital multimeter to make sure that you have them properly sorted.
 
  ![Components](https://github.com/sstojos/zynthian-mini/blob/main/resources/beta-photos/components.jpg)
