@@ -21,17 +21,17 @@
     Quantity: 5  
     Where to buy: https://www.aliexpress.com/item/1005005894912292.html
 
-4. Capacitors - Ceramic - Non-Polarized   100n and 10n
-    Value: 100n 
-    PCB label: C22,C16,C19,C13,C23,C20,C9,C26,C27,C32,C8,C18,C21,C34,C33,C17,C25,C11,C24,C31,C12,C15,C10,C14
+4. Capacitors - Ceramic - Non-Polarized   100n and 10n  
+    Value: 100n  
+    PCB label: C22,C16,C19,C13,C23,C20,C9,C26,C27,C32,C8,C18,C21,C34,C33,C17,C25,C11,C24,C31,C12,C15,C10,C14  
     Package: C_Rect_L4.0mm_W2.5mm_P2.50mm  
     Quantity: 24  
-    Where to buy: https://www.aliexpress.com/item/1005002290441861.htm
+    Where to buy: https://www.aliexpress.com/item/1005002290441861.htm  
     Value: 10n  
     PCB label: C30,C29,C35,C37,C38,C28,C39,C36  
     Package: C_Rect_L4.0mm_W2.5mm_P2.50mm  
     Quantity: 8  
-    Where to buy: https://www.aliexpress.com/item/1005002290441861.htm
+    Where to buy: https://www.aliexpress.com/item/1005002290441861.htm  
 
 5. Diode  
     Value: 1N4148  
