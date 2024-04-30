@@ -64,7 +64,7 @@
     Value: 10k  
     PCB label: R8,R7  
     Package: R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal  
-    Quantity: 1  
+    Quantity: 2  
     Where to buy: https://www.aliexpress.com/item/1005005669886834.html
 
 10. Digital Optocoupler  
@@ -90,7 +90,7 @@
 
 13. I/O Expander  
     Value: MCP23017_SP  
-    PCB label: MCPMCP23017_SP1  
+    PCB label: MCPMCP23017_SP1, MCPMCP23017_SP2  
     Package: DIP-28_W7.62mm  
     Quantity: 2  
     Where to buy: https://www.aliexpress.com/item/1005005363863079.html
@@ -123,9 +123,9 @@
 
 17. Push Button  
     Value:   
-    PCB label: SW2,SW4,SW1,SW3  
+    PCB label:SW14,SW9,SW16,SW20,SW6,SW10,SW8,SW2,SW17,SW4,SW12,SW19,SW5,SW1,SW13,SW18,SW15,SW7,SW11,SW3 
     Package: push-button  
-    Quantity: 4  
+    Quantity: 20  
     Where to buy: https://www.aliexpress.com/item/32912263133.html
 
 18. 5" DSI Screen for Raspberry Pi  
@@ -135,4 +135,19 @@
     Quantity: 1  
     Where to buy: https://www.aliexpress.com/item/1005005353135304.html
 
-19. Raspberry Pi 4 4GB
+19. Raspberry Pi 4 4GB  with heatsink  
+     Where to buy heatsink: https://www.aliexpress.com/item/1005004774833369.html  
+
+20. 1/4 Stereo jack  
+    Value: J1  
+    PCB label: J1  
+    Package: Jack_6.35mm_Neutrik_NMJ6HFD2_Horizontal  
+    Quantity: 1  
+    Where to buy: https://www.aliexpress.com/item/4001266094691.html  
+
+21. RCA Stereo jack
+    Value: J2  
+    PCB label: J2  
+    Package: RCA RS-234 
+    Quantity: 1  
+    Where to buy: https://www.aliexpress.com/item/1005001629197904.html    
