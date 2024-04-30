@@ -95,17 +95,17 @@
     Quantity: 2  
     Where to buy: https://www.aliexpress.com/item/1005005363863079.html
 
-14. 2x20 Pin Header - male and female
-    Male:
-    PCB label: HAT1
+14. 2x20 Pin Header - male and female  
+    Male:  
+    PCB label: HAT1  
     Package: PinSocket_2x20_P2.54mm_Vertical  
     Quantity: 1  
-    Where to buy: https://www.aliexpress.com/item/4000133266617.html
-    Female:
-    PCB label: RPi1
-    Package: two spacer female 40pin vertical header
+    Where to buy: https://www.aliexpress.com/item/4000133266617.html  
+    Female:  
+    PCB label: RPi1  
+    Package: two spacer female 40pin vertical header  
     Quantity: 1  
-    Where to buy: https://www.aliexpress.com/item/4001095693537.html
+    Where to buy: https://www.aliexpress.com/item/4001095693537.html  
 
 15. Encoder with a Switch  
     Value:   
