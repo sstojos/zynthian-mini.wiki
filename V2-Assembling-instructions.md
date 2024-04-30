@@ -1,4 +1,4 @@
-To assemble zynthian mini V1 version you will require:
+To assemble zynthian mini V2 version you will require:
 
 * PCB that need to be produced based on KiCad design in this repository. You can find it inside repository master https://github.com/sstojos/zynthian-mini
 * All components that need to be soldered to PCB and screen. For detail list of all components check [[V2 Components required|V2 Components required]] page.
