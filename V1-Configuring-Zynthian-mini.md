@@ -14,7 +14,7 @@ You will be prompted to login. Depending on the zytnhian image that you flashed 
 
 This is the screen shot of the zynthian web admin UI:
 
-![zynthian web admin UI](https://github.com/sstojos/zynthian-mini/raw/main/resources/beta-photos/config-1.png)
+![zynthian web admin UI](https://github.com/sstojos/zynthian-mini/raw/v1-4-buttons-no-audio-in/resources/beta-photos/config-1.png)
 
 The main hardware configuration sections that need to be configured for Zynthian mini are inside the red boxes.
 
