@@ -78,10 +78,6 @@ Then connect raspberry Pi to PCB.
 
 ![Assembling](https://github.com/sstojos/zynthian-mini/blob/main/resources/rpi_to_pcb.png)
 
-Now go to [[V2 Configuring Zynthian mini|V2 Configuring Zynthian mini]] page to configure Zynthian mini V2 hardware.
+Now go to [V2 Configuring Zynthian mini](https://github.com/sstojos/zynthian-mini/wiki/V2-Configuring-Zynthian-mini) to configure Zynthian mini V2 hardware.
 
-Once everything is configured and working it is a time to put zynthian into the enclosure. Instructions how to create one and how to assembly zynthian mini into it can be found inside [[V2 Enclosure|V2 Enclosure]] page.
-
-
-
-
+Once everything is configured and working it is a time to put zynthian into the enclosure. Instructions how to create one and how to assembly zynthian mini into it can be found inside [V2 enclosure](https://github.com/sstojos/zynthian-mini/wiki/V2-enclosure) page.
