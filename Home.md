@@ -12,9 +12,19 @@ The main features of zynthian MINI are:
   -- full enclosure that can be 3d printed
 - all connectors are easy to reach (V1  does not have RPI connectors aligned to the edge of the PCB)
 
-There are several version of zynthian MINI.
+There are two versions of zynthian MINI.
 
-- V1 version has 4 additional push buttons (similar to version 4). It also has raspberry pi fixed to screen screws and therefore rpi connectors are harder to reach because they are not aligned to the edge of the PCB.
+## Zynthian Mini V1
+
+![Zynthian Mini V1 Top](https://github.com/sstojos/zynthian-mini/blob/main/resources/zynthian_mini_v1_top.png)
+
+V1 version has 4 additional push buttons (similar to official zynthian V4). It also has raspberry pi fixed to screen screws and therefore rpi connectors are harder to reach because they are not aligned to the edge of the PCB.
+
+V1 is hosted inside its own branch called [1-4-buttons-no-audio-in](https://github.com/sstojos/zynthian-mini/tree/v1-4-buttons-no-audio-in)
+
+## Zynthian Mini V2
+
+![Zynthian Mini V1 Top](https://github.com/sstojos/zynthian-mini/blob/main/resources/zynthian_mini_v2_top.png)
 
 - V2 version has 
 
@@ -26,9 +36,7 @@ There are several version of zynthian MINI.
 
   - has additional connectors for soldering RCA or 1/4 Neutrik type of connectors for audio out so that it is more rigid connection instead of using small stereo connector that comes with audio card.
 
-Each version has its own github branch. Each version has also its own wiki page for assembling instructions.
-
-Github main branch hosts that latest recommended version.
+Zynthian MINI V2 is hosted inside its own branch as well as insdie the main.
 
 This repo also include first "V1 beta" version that should not be used because it has the same features as V1 version and require additional buttons fix to get it fully working. It is hosted in this repository simple for historical reasons
 
