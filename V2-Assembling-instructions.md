@@ -52,7 +52,7 @@ Then solder the switches.
 
 Finally solder the encoders. After soldering them cut any excess wires because that side will be very close to RPI heatsink so any contact to it must be avoided.
 
-![Components](https://github.com/sstojos/zynthian-mini/blob/main/resources/soldering-step-9.png)
+![Components](https://github.com/sstojos/zynthian-mini/blob/main/resources/soldering-step-10.png)
 
 You have finished the hard part - soldering. Now you just need to assemble everything together.
 
