@@ -36,7 +36,9 @@ V1 is hosted inside its own branch called [1-4-buttons-no-audio-in](https://gith
 
   - has additional connectors for soldering RCA or 1/4 Neutrik type of connectors for audio out so that it is more rigid connection instead of using small stereo connector that comes with audio card.
 
-Zynthian MINI V2 is hosted inside its own branch as well as insdie the main.
+Zynthian MINI V2 is hosted inside the [main](https://github.com/sstojos/zynthian-mini).
+
+## Other Info
 
 This repo also include first "V1 beta" version that should not be used because it has the same features as V1 version and require additional buttons fix to get it fully working. It is hosted in this repository simple for historical reasons
 
