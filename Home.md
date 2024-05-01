@@ -20,7 +20,7 @@ There are two versions of zynthian MINI.
 
 V1 version has 4 additional push buttons (similar to official zynthian V4). It also has raspberry pi fixed to screen screws and therefore rpi connectors are harder to reach because they are not aligned to the edge of the PCB.
 
-V1 is hosted inside its own branch called [1-4-buttons-no-audio-in](https://github.com/sstojos/zynthian-mini/tree/v1-4-buttons-no-audio-in)
+Zynthian Mini V1 design artifacts (PCB and case) are hosted inside its own branch called [1-4-buttons-no-audio-in](https://github.com/sstojos/zynthian-mini/tree/v1-4-buttons-no-audio-in)
 
 ## Zynthian Mini V2
 
@@ -36,7 +36,7 @@ V1 is hosted inside its own branch called [1-4-buttons-no-audio-in](https://gith
 
   - has additional connectors for soldering RCA or 1/4 Neutrik type of connectors for audio out so that it is more rigid connection instead of using small stereo connector that comes with audio card.
 
-Zynthian MINI V2 is hosted inside the [main](https://github.com/sstojos/zynthian-mini).
+Zynthian MINI V2 design artifacts (PCB and case) are hosted inside the [main](https://github.com/sstojos/zynthian-mini) branch.
 
 ## Other Info
 
