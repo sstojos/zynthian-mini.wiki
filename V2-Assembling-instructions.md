@@ -1,6 +1,6 @@
 To assemble zynthian mini V2 version you will require:
 
-* PCB that need to be produced based on KiCad design in this repository. You can find it inside repository master https://github.com/sstojos/zynthian-mini
+* PCB that need to be produced based on KiCad design in this repository. You can find it inside master repository hadrware KiCad folder. https://github.com/sstojos/zynthian-mini/tree/main/hardware-KiCad
 * All components that need to be soldered to PCB and screen. For detail list of all components check [[V2 Components required|V2 Components required]] page.
 * Raspberry Pi 4
 
@@ -8,49 +8,75 @@ NOTE: Do not be confused that some of the  instruction images shown here do not 
 
 First get PCB and all components sorted  by their type. Check their values using digital multimeter to make sure that you have them properly sorted.
 
- ![Components](https://github.com/sstojos/zynthian-mini/blob/main/resources/beta-photos/components.jpg)
+ ![Components](https://github.com/sstojos/zynthian-mini/blob/main/resources/components_v2.JPEG)
 
 Heat up the solder iron and make sure that its tip is clean. If not put some solder on it and clean it with wet sponge. It has to be shiny silver tip.
 
 Start by soldering back side of the PCB. Order of soldering is always from smallest to tallest components. 
 
-First solder resistors and diode.
+First solder resistors and diode and microchips such as Digital optocoupler (H11L1M), hex inverting schmitt trigger (74HCT14) and I/O Expander  (MCP23017). Pay attention to orientation of these microchips.
 
- ![Components]()
+![Components](https://github.com/sstojos/zynthian-mini/blob/main/resources/soldering-step-1.png)
 
-Then solder microchips such as Digital optocoupler (H11L1M), hex inverting schmitt trigger (74HCT14) and I/O Expander  (MCP23017). Pay attention to orientation of these microchips.
+Then solder film and ceramic and film capacitors at the back (orientation not important - they are non polarized).
 
- ![Components]()
+![Components](https://github.com/sstojos/zynthian-mini/blob/main/resources/soldering-step-2.png)
 
-Then solder film and ceramic capacitors (orientation not important - they are non polarized).
+Then solder film and ceramic capacitors at the front (orientation not important - they are non polarized).
 
- ![Components]()
+![Components](https://github.com/sstojos/zynthian-mini/blob/main/resources/soldering-step-3.png)
 
-Then solder sound card. First solder male header pins that came with the card and the solder it to PCB board. Solder at the same time also 2x20 male header pins connector for Raspberry Pi.
+Then solder female and male headers
 
- ![Components]()
+![Components](https://github.com/sstojos/zynthian-mini/blob/main/resources/soldering-step-4.png)
 
 Then solder two electrolytic capacitors. Pay attention to their orientation. 
 
- ![Components]()
+![Components](https://github.com/sstojos/zynthian-mini/blob/main/resources/soldering-step-5.png)
+
+Then solder sound card. First solder male header pins that came with the card and the solder it to PCB board. 
+
+![Components](https://github.com/sstojos/zynthian-mini/blob/main/resources/soldering-step-6.png)
+
+Make sure that you have cut sound card pins - they are too long and they will touch the screen if you leave them as it is.
+
+![Components](https://github.com/sstojos/zynthian-mini/blob/main/resources/soldering-step-7.png)
 
 Then solder three MIDI connectors.
 
- ![Components]()
+![Components](https://github.com/sstojos/zynthian-mini/blob/main/resources/soldering-step-8.png)
 
-You have now finished soldering components that are placed on the bottom part of PCB. Now it is the time to solder encoders and push buttons on the top side of the PCB.
+Then solder the switches.
 
- ![Components]()
+![Components](https://github.com/sstojos/zynthian-mini/blob/main/resources/soldering-step-9.png)
+
+Finally solder the encoders. After soldering them cut any excess wires because that side will be very close to RPI heatsink so any contact to it must be avoided.
+
+![Components](https://github.com/sstojos/zynthian-mini/blob/main/resources/soldering-step-9.png)
 
 You have finished the hard part - soldering. Now you just need to assemble everything together.
 
-First connect short cable that comes with a screen to the screen. Then screw small hex mounts for Raspberry Pi. Do not connect Raspberry Pi yet. Finally connect PCB to the screen using 4 long 25mm hex screens. Make sure that screen cable went through the PCB opening as on the photo bellow. Do not be confused that screen top is on the bottom. We will fix this wrong orientation in Zynthian config. It has to be like that so that Raspberry Pi USB and network  connections are easy to reach and screen cable is easy to connect to Raspberry Pi. The same orientation of the screen is on the original Zynthian V5.
+This instruction here are just assembling everything for testing. You should test it before assembling into the case.
 
- ![Components]()
+First remove two screen posts that are not necessary and could touch some of the PCB components.
 
-Now attach Raspberry Pi to the screen with small M2.5 screws that came with the screen. Make sure that you have flashed latest stable Zynthian image to micro SD card and you have inserted micro SD card into Raspberry Pi before assembling. You can read more about flashing Zynthian image on Zynthian wiki. Finally connect screen cable to PCB and PCB and Raspberry Pi with short ribbon cable.
+![Assembling](https://github.com/sstojos/zynthian-mini/blob/main/resources/screen_post_removal.png)
 
- ![Components]()
+Then connect longer cable that comes with a screen to the screen and attach the screen to PCB. 
+
+![Assembling](https://github.com/sstojos/zynthian-mini/blob/main/resources/screen_cable.png)
+
+Then screw appropriate hex mounts to PCB for Raspberry Pi. Do not connect Raspberry Pi yet. The type of hex mounts will depend on heatsink that you use. Also connect the screen cable to RPI. 
+
+![Assembling](https://github.com/sstojos/zynthian-mini/blob/main/resources/rpi_screen_cable.png)
+
+Then connect heatsink to raspberry pi.
+
+![Assembling](https://github.com/sstojos/zynthian-mini/blob/main/resources/rpi_cooler.png)
+
+Then connect raspberry Pi to PCB.
+
+![Assembling](https://github.com/sstojos/zynthian-mini/blob/main/resources/rpi_to_pcb.png)
 
 Now go to [[V2 Configuring zynthian mini|V2 configuring zynthian mini]] page to configure Zynthian mini V2 hardware.
 
