@@ -19,7 +19,7 @@ If you have not connected zynthian to your network using network cable you will 
 
 You will need to find out zynthian IP address by long touching top left corner of the screen where it says "Mixer" which will open the admin page and then scroll down to Network info. Select network info where you will be able to see IP address if zynthian is properly connected to your network.
 
-You will be prompted to login. Oram default password is "opensynth".
+Open browser on another computer and type zynthian IP addrese into browser's address bar. You will be prompted to login to zynthian web configuration UI. Oram default password is "opensynth".
 
 ## Update zynthian oram software
 
