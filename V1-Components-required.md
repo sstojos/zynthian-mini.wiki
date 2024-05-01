@@ -1,4 +1,4 @@
- ![Components](https://github.com/sstojos/zynthian-mini/blob/main/resources/beta-photos/components.jpg)
+ ![Components](https://github.com/sstojos/zynthian-mini/blob/v1-4-buttons-no-audio-in/resources/beta-photos/components.jpg)
 
 1. Capacitors - Electrolytic - Polarized  
     Value: 470u 10V  
