@@ -25,6 +25,16 @@ Download all four parts from zynthian MINI V2 guthub repository.
 * [leg.stl](https://github.com/sstojos/zynthian-mini/blob/main/CAD/leg.stl)
 
 Print first top part by:
-importing the stl into printer slicer and 
+
+* importing the top.stl into printer's slicing software
+* lay the top of the part to the printer bed
+* slice it with 15% infill and with support and brim
+
+Top part takes around 4 hours to be printed on today's commodity printers that can easily do 250mm/s such is Elegoo Neptune 4.
+
+Then print all other 3 parts together. Use the same settings as for top part. The rest will be printed much quicker.
+
+### Assembling all parts into 3D printed case
 
 ## PCB top and bottom covers
+
