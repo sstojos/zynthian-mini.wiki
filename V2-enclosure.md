@@ -18,7 +18,7 @@ Zynthian MINI V2 3D printable case consists of four parts:
 
 ### 3D printing instructions
 
-Download all four parts from zynthian MINI V2 guthub repository.
+Download all four parts from zynthian MINI V2 github repository.
 * [top.stl](https://github.com/sstojos/zynthian-mini/blob/main/CAD/top.stl)
 * [bottom.stl](https://github.com/sstojos/zynthian-mini/blob/main/CAD/bottom.stl)
 * [sd-card-door.stl](https://github.com/sstojos/zynthian-mini/blob/main/CAD/sd-card-door.stl)
