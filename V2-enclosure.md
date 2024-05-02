@@ -1,19 +1,30 @@
-## 3D printable enclosure
+Zynthian MINI V2 can be enclosed to either:
 
-Zynthian MINI V2 3D printable enclosure consist of 4 parts:
+* 3d printable case that will fully enclose all parts
+* PCB produced top and bottom covers that is easier to acquire but will not fully protect the zynthian internals.
 
-  * Top 
-    This is most important part becasue it encloses all internal parts together. You can print just a this part and have zynthian mini much more secured then just standing oin stand offs.  
+## 3D printable case
+
+Zynthian MINI V2 3D printable case consists of four parts:
+
+  * Top   
+    This is most important part because it encloses all internal parts together. You can print just a this part and have zynthian mini much more secured then just standing on stand offs.  
   * Bottom  
-    Bottom part closes the bottom of the case and comes with opening for the SD Card  
+    Bottom part closes the bottom of the case and comes with opening for the SD Card.
   * SD card door  
-    This is a SD card door that is attahced to bottom part  
+    This is a SD card door that is attached to bottom part for easy access to zynthian's raspberry pi SD Card.
   * Legs  
-    This are small legs that are attached and glued to bottom part. They are designed to be a separate part from bottom so that bottom can be easily sliced without too much support.  
+    These are small legs that are attached (glued) to the bottom part. They are designed to be a separate part from bottom part so that bottom part can be placed to printing bed and sliced without too much additional support.
 
 ### 3D printing instructions
 
+Download all four parts from zynthian MINI V2 guthub repository.
+* [top.stl](https://github.com/sstojos/zynthian-mini/blob/main/CAD/top.stl)
+* [bottom.stl](https://github.com/sstojos/zynthian-mini/blob/main/CAD/bottom.stl)
+* [sd-card-door.stl](https://github.com/sstojos/zynthian-mini/blob/main/CAD/sd-card-door.stl)
+* [leg.stl](https://github.com/sstojos/zynthian-mini/blob/main/CAD/leg.stl)
 
-
+Print first top part by:
+importing the stl into printer slicer and 
 
 ## PCB top and bottom covers
