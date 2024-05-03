@@ -14,7 +14,9 @@ Zynthian MINI V2 3D printable case consists of four parts:
   * SD card door  
     This is a SD card door that is attached to bottom part for easy access to zynthian's raspberry pi SD Card.
   * Legs  
-    These are small legs that are attached (glued) to the bottom part. They are designed to be a separate part from bottom part so that bottom part can be placed to printing bed and sliced without too much additional support.
+    These are small legs that are attached (glued) to the bottom part. They are designed to be a separate part from bottom part so that bottom part can be placed to printing bed and sliced without too much additional support. There is one stl file for one leg so you will need to print four of these.
+
+You can either print this case yourself if you have a printer or give these 4 files to some of your friends that have it and point them to instructions here.
 
 ### 3D printing instructions
 
@@ -27,16 +29,19 @@ Download all four parts from zynthian MINI V2 github repository.
 Print first the following parts together top, sd card door and four leg parts by:
 
 * importing them to printer's slicing software
-* lay the top side of top.stl part the printer onto the printer bed 
+* make copy of leg part so taht there are four of them
+* lay the top side of top.stl part onto the printer bed 
 * lay the top side of sd-card-door.stl part onto the printer bed 
-* leave legs as the are
-* arange all part nicesly (you cna use slicers auto araneg feature)
-* paint "zynthian mini" logo with no support instructions - there is not need to add support and additional support will jsut be very hard to remove from such a tiny letters.
+* leave legs as they are imported
+* arrange all part nicely aso that they do not overlap (you can use slicers auto arange feature)
+* set "zynthian mini" logo with "no support" instructions - there is not need to add support to these letters (it depend on the slicer how you do that but typically you can do this by painting them with no support indicator) 
 * slice it with 15% infill and with support
+* do you standard preparation of you printer before prinitng (e.g. bed  level, z offset etc)
+* upload the print instructions from slicer and start printing
 
-This will take around 3:30 hours to print on these days commodity printers that can easily do 250mm/s such is Elegoo Neptune 4.
+This will print around 3:30 hours on average commodity printers these days that can easily do 250mm/s such is Elegoo's Neptune 4 or Anycubic Kobra 2.
 
-Then print bottom part. Use the same settings as for top part. The rest will be printed much quicker.
+Then print bottom part. Lay bottom side of bottom part onto the printer bed. Use the same settings as for previous  parts. Bottom part will be printed much quicker.
 
 ### Assembling all parts into 3D printed case
 
