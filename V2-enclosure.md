@@ -8,7 +8,7 @@ Zynthian MINI V2 can be enclosed to either:
 Zynthian MINI V2 3D printable case consists of four parts:
 
   * Top   
-    This is most important part because it encloses all internal parts together. You can print just a this part and have zynthian mini much more secured then just standing on stand offs.  
+    This is most important part because it encloses all internal parts together. You can print just this part and have zynthian mini much more secured then just standing on stand offs.  
   * Bottom  
     Bottom part closes the bottom of the case and comes with opening for the SD Card.
   * SD card door  
