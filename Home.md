@@ -1,11 +1,11 @@
-Zynthian Mini is minimalistic approach to build zynthian synthesizer that should be cheap and easy to assemble but still covering most of zynthian synth capabilities including latest 5" screen.
+Zynthian Mini is minimalistic approach to build zynthian which is open source project for building a compact, self-contained, music-making computer that can be used as a keyboard expander, audio effects unit, MIDI processor / router and groovebox / micro-DAW that is cost effective and easy to assemble and covering most of zynthian capabilities.
 
-This is not another professional build of a zyntnhian synth. If you are looking for that go to [zynthian web site](https://zynthian.org/) and purchase one there. This zynthian mini is lucking capabilities such as audio-in, TRS audio connectors, does not come with the best in class DAC for audio out, does not have rigid metal case neither it is thoroughly tested.
+This is not another professional build of a zyntnhian music machine. If you are looking for professional kit then go to [zynthian web site](https://zynthian.org/) and purchase one there. This zynthian mini is lucking capabilities that some of professional musicians really need such as audio-in, TRS audio connectors, best in class DAC for audio out or a rigid metal case.
 
 The main features of zynthian MINI are:
-- include encoders and there swicthes controlled in the same way as zynthian v4 and v5 using the MCP23017 i/o extender
-- include MIDI IN, OUT and THRU
-- include AUDIO OUT (PMC5102 DAC) using very affordable i2S card
+- include encoders and switches that controll zynthian  software in the same way as official zynthian v4 and v5 kits using the MCP23017 i/o extender
+- include MIDI IN, MIDI OUT and MIDI THRU
+- include a I2S DAC for AUDIO OUT based on PMC5102 chip that is affordable to buy
 - does not need any cabling inside (V1 require a short 40 pin ribbon cable). 
 - does not need the case to test it but it include design of two type of enclosure
   -- simple enclosure that only cover the top and bottom part of the device that can be also produced in the same way as PCBs
