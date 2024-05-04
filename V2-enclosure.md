@@ -76,6 +76,14 @@ Then put solder on top of the insert and gently pushed it inside the hole so tha
 
 ![heat set inset pushed](https://github.com/sstojos/zynthian-mini/blob/main/resources/assembly-2.png)
 
+Here is the location of holes where heat set inserts need to be inserted for top part
+
+![heat set inset pushed](https://github.com/sstojos/zynthian-mini/blob/main/resources/assembly-3.png)
+
+Here is the location of holes where heat set inserts need to be inserted for bottom part
+
+![heat set inset pushed](https://github.com/sstojos/zynthian-mini/blob/main/resources/assembly-4.png)
+
 
 ## PCB top and bottom covers
 
