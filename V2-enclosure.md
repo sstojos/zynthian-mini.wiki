@@ -104,5 +104,45 @@ Now screw raspberry pi posts and HAT posts to PCB. Here is their locations on PC
 
 ![raspberry pi posts and HAT posts](https://github.com/sstojos/zynthian-mini/blob/main/resources/assembly-7.png)
 
+#### Step 4 - put PCB into the case and attach the screen screws
+
+Here is the location of screen screws on the PCB:
+
+![screen screw location](https://github.com/sstojos/zynthian-mini/blob/main/resources/assembly-8.png)
+
+#### Step 5 - screw PCB to the case
+
+Here is the location of PCB screws that need to be screwed into the case:
+
+![PCB screw location](https://github.com/sstojos/zynthian-mini/blob/main/resources/assembly-9.png)
+
+#### Step 6 - screw encoder screw nuts
+
+![encoder nuts](https://github.com/sstojos/zynthian-mini/blob/main/resources/assembly-10.png)
+
+#### Step 7 - screw Neutrik connector nut
+
+![Neutrik nut](https://github.com/sstojos/zynthian-mini/blob/main/resources/assembly-11.png)
+
+#### Step 8 - attach screen cable to the raspberry pi
+
+![screen cable](https://github.com/sstojos/zynthian-mini/blob/main/resources/assembly-12.png)
+
+#### Step 9 - connect raspberry pi to the PCB
+
+Here is location of raspbery pi post screws that need to be screwed
+
+![raspberry pi post screws](https://github.com/sstojos/zynthian-mini/blob/main/resources/assembly-13.png)
+
+#### Step 10 - attach the sd card door to bottom pat using a screw and glue legs to bottom part
+
+![sd card door and legs](https://github.com/sstojos/zynthian-mini/blob/main/resources/assembly-14.png)
+
+#### Step 11 - screw bottom part to top part
+
+![bottom screws](https://github.com/sstojos/zynthian-mini/blob/main/resources/assembly-15.png)
+
 ## PCB top and bottom covers
+
+Information here will be added once first PCB covers are produced and tested.
 
