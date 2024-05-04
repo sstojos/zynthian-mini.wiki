@@ -74,7 +74,7 @@ Heat set inserts are easily inserted using solder. The first you need to put ins
 
 Then put solder on top of the insert and gently pushed it inside the hole so that it is fully in like this:
 
-![heat set inset pushed](https://github.com/sstojos/zynthian-mini/blob/main/resources/assembly-1.png)
+![heat set inset pushed](https://github.com/sstojos/zynthian-mini/blob/main/resources/assembly-2.png)
 
 
 ## PCB top and bottom covers
