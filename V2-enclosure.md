@@ -94,7 +94,7 @@ First attach the cable to the screen. Then lay down the top part face down on th
 
 Check that screen top is flat with top part face:
 
-![heat set inset pushed](https://github.com/sstojos/zynthian-mini/blob/main/resources/assembly-5.png)
+![heat set inset pushed](https://github.com/sstojos/zynthian-mini/blob/main/resources/assembly-6.png)
 
 Screen opening on top part is snag enough to keep screen in place while you are moving the top part even though screen is not yet fixed to anything.
 
