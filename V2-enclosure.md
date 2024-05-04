@@ -68,7 +68,13 @@ Here is the list of all components required to assemble zynthian mini V2 into th
 
 #### Step 1 - insert 3 heat set inserts into top and 5 into bottom part
 
-Het
+Heat set inserts are easily inserted using solder. The first you need to put insert into the position like this:
+
+![heat set inset positioned](https://github.com/sstojos/zynthian-mini/blob/main/resources/assembly-1.png)
+
+Then put solder on top of the insert and gently pushed it inside the hole so that it is fully in like this:
+
+![heat set inset pushed](https://github.com/sstojos/zynthian-mini/blob/main/resources/assembly-1.png)
 
 
 ## PCB top and bottom covers
