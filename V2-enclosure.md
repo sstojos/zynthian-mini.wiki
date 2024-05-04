@@ -84,6 +84,21 @@ Here is the location of holes where heat set inserts need to be inserted for bot
 
 ![heat set inset pushed](https://github.com/sstojos/zynthian-mini/blob/main/resources/assembly-4.png)
 
+There are other 2 holes for heat set inserts on the other side of the bottom part.
+
+#### Step 2 - put screen inside the top part
+
+First attach the cable to the screen. Then lay down the top part face down on the flat surface and put the screen through the screen opening like this:
+
+![heat set inset pushed](https://github.com/sstojos/zynthian-mini/blob/main/resources/assembly-5.png)
+
+Check that screen top is flat with top part face:
+
+![heat set inset pushed](https://github.com/sstojos/zynthian-mini/blob/main/resources/assembly-5.png)
+
+Screen opening on top part is snag enough to keep screen in place while you are moving the top part even though screen is not yet fixed to anything.
+
+#### Step 3 - screw raspberry pi posts and HAT posts to the PCB
 
 ## PCB top and bottom covers
 
