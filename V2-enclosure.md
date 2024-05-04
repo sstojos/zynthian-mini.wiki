@@ -51,6 +51,16 @@ Here is the list of all components required to assemble zynthian mini V2 into th
 
 ![zynthian Mini V2 components](https://github.com/sstojos/zynthian-mini/blob/main/resources/case-assembly-parts.png)
 
+1. Case Top part  
+2. Case Bottom part  
+3. Case SD Card door part  
+4. Case legs parts  
+5. 8 brass heat set inserts - M2.5xL4xOD3.5 - can be purchased [here](https://www.aliexpress.com/item/1005006071488810.html)  
+6. 8 screws for brass heat set inserts - M2.5, 6mm - can be purchased [here](https://www.aliexpress.com/item/4001248931159.html)  
+
+
+
+Step 1
 
 
 ## PCB top and bottom covers
