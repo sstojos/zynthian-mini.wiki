@@ -47,5 +47,11 @@ Then print bottom part. Lay bottom side of bottom part onto the printer bed. Use
 
 ### Assembling all parts into 3D printed case
 
+Here is the list of all components required to assemble zynthian mini V2 into the case:
+
+![zynthian Mini V2 components](https://github.com/sstojos/zynthian-mini/blob/main/resources/case-assembly-parts.png)
+
+
+
 ## PCB top and bottom covers
 
