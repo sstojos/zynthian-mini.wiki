@@ -96,9 +96,13 @@ Check that screen top is flat with top part face:
 
 ![heat set inset pushed](https://github.com/sstojos/zynthian-mini/blob/main/resources/assembly-6.png)
 
-Screen opening on top part is snag enough to keep screen in place while you are moving the top part even though screen is not yet fixed to anything.
+Screen opening on top part is snag enough to keep screen in place while you are moving the top part even though screen is not yet fixed to anything. Don't be confused that screen is up side down - this is intentional so that screen cable connector is close to the raspberry pi connector.
 
 #### Step 3 - screw raspberry pi posts and HAT posts to the PCB
+
+Now screw raspberry pi posts and HAT posts to PCB. Here is their locations on PCB:
+
+![raspberry pi posts and HAT posts](https://github.com/sstojos/zynthian-mini/blob/main/resources/assembly-7.png)
 
 ## PCB top and bottom covers
 
