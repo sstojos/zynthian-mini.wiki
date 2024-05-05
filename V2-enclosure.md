@@ -39,6 +39,8 @@ Print first the following parts together top, sd card door and four leg parts by
 * do you standard preparation of you printer before prinitng (e.g. bed  level, z offset etc)
 * upload the print instructions from slicer and start printing
 
+![slicer screenshot](https://github.com/sstojos/zynthian-mini/blob/main/resources/slicer-screenshot-01.png)
+
 This will print around 3:30 hours on average commodity printers these days that can easily do 250mm/s such is Elegoo's Neptune 4 or Anycubic Kobra 2.
 
 [Here](https://youtu.be/5RSKHbG7Gxg) is a timelapse of the print.
