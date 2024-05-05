@@ -59,12 +59,12 @@ Here is the list of all components required to assemble zynthian mini V2 into th
 4. Case legs parts  
 5. brass heat set inserts (quantity 8) - M2.5xL4xOD3.5 - can be purchased [here](https://www.aliexpress.com/item/1005006071488810.html)  
 6. screws for brass heat set inserts (quanity 8) - M2.5, 6mm - can be purchased [here](https://www.aliexpress.com/item/4001248931159.html)  
-7. 5" DSI screen - check [here](https://github.com/sstojos/zynthian-mini/wiki/V2-Components-required) where to buy it  
+7. 5" DSI screen and its screws - check [here](https://github.com/sstojos/zynthian-mini/wiki/V2-Components-required) where to buy it  
 8. zynthian MINI V2 PCB - check [here](https://github.com/sstojos/zynthian-mini/wiki/V2-Assembling-instructions) how to assemble it  
-9. enncoder caps (quantity 4) - check [here](https://github.com/sstojos/zynthian-mini/wiki/V2-Components-required) where to buy it  
+9. enncoder caps (quantity 4) and nuts - check [here](https://github.com/sstojos/zynthian-mini/wiki/V2-Components-required) where to buy it  
 10. Neutrik 1/4 stereo connector cap - check [here](https://github.com/sstojos/zynthian-mini/wiki/V2-Components-required) where to buy it  
 11. raspberry pi 4 with heatsink  
-12. raspbery pi posts - their size depend on heatsink - the standard [zynthian MINI V2 PCB build](https://github.com/sstojos/zynthian-mini/wiki/V2-Components-required) recommends two spacers connector which is 16mm long so that there is enough space for raspberry pi to cool. Therefore if heatsink is 7mm then raspberry pi posts need to be 9mm (7mm+9mm=16mm)  
+12. raspbery pi posts and their screws - their size depend on heatsink - the standard [zynthian MINI V2 PCB build](https://github.com/sstojos/zynthian-mini/wiki/V2-Components-required) recommends two spacers connector which is 16mm long so that there is enough space for raspberry pi to cool. Therefore if heatsink is 7mm then raspberry pi posts need to be 9mm (7mm+9mm=16mm)  
 13. HAT posts (quantity 4) - 11mm standard.  
 14. Tools required - soldering iron for inserting heat set inserts and small phillips screw driver  
 
