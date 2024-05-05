@@ -64,15 +64,15 @@ Here is the list of all components required to assemble zynthian mini V2 into th
 11. raspberry pi 4 with heatsink  
 12. raspbery pi posts - their size depend on heatsink - the standard [zynthian MINI V2 PCB build](https://github.com/sstojos/zynthian-mini/wiki/V2-Components-required) recommends two spacers connector which is 16mm long so that there is enough space for raspberry pi to cool. Therefore if heatsink is 7mm then raspberry pi posts need to be 9mm (7mm+9mm=16mm)  
 13. HAT posts (quantity 4) - 11mm standard.  
-14. Tools required - solder for inserting heat set inserts and small phillips screw driver  
+14. Tools required - soldering iron for inserting heat set inserts and small phillips screw driver  
 
 #### Step 1 - insert 3 heat set inserts into top and 5 into bottom part
 
-Heat set inserts are easily inserted using solder. The first you need to put insert into the position like this:
+Heat set inserts are easily inserted using soldering iron. The first you need to put insert into the position like this:
 
 ![heat set inset positioned](https://github.com/sstojos/zynthian-mini/blob/main/resources/assembly-1.png)
 
-Then put solder on top of the insert and gently pushed it inside the hole so that it is fully in like this:
+Then put soldering iron on top of the insert and gently pushed it inside the hole so that it is fully in like this:
 
 ![heat set inset pushed](https://github.com/sstojos/zynthian-mini/blob/main/resources/assembly-2.png)
 
